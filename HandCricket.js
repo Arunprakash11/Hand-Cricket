@@ -7,17 +7,17 @@ function simHandCricket(playerMov) {
     let result = '';
 
     if (playerMov === comMove) {
-        result = `You are OUT!' ${totalScore}. New Game Starting...`;
+        result = `You are OUT!  &nbsp;&nbsp;  Click Reset Game...`;
         totalScore = 0;
     } 
     else {
         if(playerMov === '0'){
             totalScore += Number(comMove);
-            result = `You Scored ${playerMov} Runs!  &nbsp;&nbsp;&nbsp;  Total Runs: ${totalScore}`;
+            result = `You Scored ${playerMov} runs!  &nbsp;&nbsp;&nbsp;  Total Runs: ${totalScore}`;
         }
         else{
             totalScore += Number(playerMov);
-            result = `You scored ${playerMov} runs! &nbsp;&nbsp;&nbsp; Total Runs: ${totalScore}`;
+            result = `You Scored ${playerMov} runs!  &nbsp;&nbsp;&nbsp;  Total Runs: ${totalScore}`;
         }
     }   
 
@@ -34,7 +34,7 @@ function resetGame() {
 
     document.querySelector('.HC-Move').innerHTML = `Your Move: <b> - </b> &nbsp;&nbsp; Computer Move: <b> - </b>`;
 
-    document.querySelector('.HC-Result').innerHTML = `Game Reset! Start Scoring Again.`;
+    document.querySelector('.HC-Result').innerHTML = `Game Restarted! Start Scoring Again.`;
 
     //document.querySelector('.HC-CScore').innerHTML = `Current Score: <b>0</b>`;
 }
