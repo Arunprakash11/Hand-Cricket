@@ -4,51 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hand Cricket</title>
-    
-
-    <link rel="stylesheet" href="">
-
+ 
     
 </head>
 <body>
+
+    <br><br>
 
     <div class="title">Hand Cricket Game</div>
 
     <br><br>
 
+        <!-- Enter PlayerName
     <input type="text" id="userName" placeholder="Player Name">
 
     <br><br>
 
+         Coin Toss Button 
     <button class="C-Toss">Coin Toss</button>
 
-    <div class="tossResult"></div>
+    <div class="tossResult"></div> -->
 
     <br><br>
 
-    <button onclick="playGame('DuckZ')"  class="Duck">0</button>
+        <!-- Duck -->
+    <button onclick="simHandCricket('0')"  class="Duck">0</button>
 
-    <button onclick="playGame('Single')" class="The-one">1</button>
+        <!-- Single Run -->
+    <button onclick="simHandCricket('1')" class="The-one">1</button>
 
-    <button onclick="playGame('Double')" class="We-two">2</button>
+        <!-- Two Run -->
+    <button onclick="simHandCricket('2')" class="We-two">2</button>
 
-    <button onclick="playGame('Triple')" class="Trio">3</button>
+        <!-- Triple Runs -->
+    <button onclick="simHandCricket('3')" class="Trio">3</button>
 
-    <button onclick="playGame('Fours')" class="Fan-Four">4</button>
+        <!-- Four Runs -->
+    <button onclick="simHandCricket('4')" class="Fan-Four">4</button>
 
-    <button onclick="playGame('Bfive')" class="By-five">5</button>
+        <!-- Five Runs -->
+    <button onclick="simHandCricket('5')" class="By-five">5</button>
     
-    <button onclick="playGame('Hits')" class="Hit-six">6</button>
+        <!-- Max Runs -->
+    <button onclick="simHandCricket('6')" class="Hit-six">6</button>
 
-    <div class="HC-Result"></div> <br>
+    <br><br>
 
     <div class="HC-Move"></div> <br>
 
-    <div class="HC-Score"></div> <br>
+    <div class="HC-Result"></div><br>
 
-    <button class="HC-Reset-Score"></button>
+    <div class="HC-CScore"></div><br>
+
+    <button onclick="resetGame()">ResetGame</button>
     
-    <script src="./handcric.js"></script>
+
+        <!-- Link the JavaScript file -->
+    <script src="./HandCricket.js"></script>
     
 </body>
 </html>
